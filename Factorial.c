@@ -70,7 +70,7 @@ int main()
                 exit(0); // Terminates program execution
 
             default:
-                printf("Wrong choice!\a\n");
+                printf("Wrong choice!\n");
         }
     }
 
