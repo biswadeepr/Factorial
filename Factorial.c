@@ -46,7 +46,7 @@ int main()
                 {
                     for (i = 2; i < num; i++)
                     {
-                        if (num % i == 0)
+                        if ((num / i) * i == num)
                         {
                             printf("Not a prime number\n");
                             break;
@@ -60,7 +60,7 @@ int main()
             case 3:
                 printf("Enter number: ");
                 scanf("%d", &num);
-                if (num % 2 == 0)
+               if ((num / 2) * 2 == num)
                     printf("Even number\n");
                 else
                     printf("Odd number\n");
